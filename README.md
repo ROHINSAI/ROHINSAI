@@ -9,7 +9,7 @@
 ---
 
 <!-- GitHub Contribution Graph -->
-![GitHub Contribution Graph](https://github-readme-activity-graph.vercel.app/graph?username=ROHINSAI&theme=react-dark&hide_border=true&area=true)
+![Rohin's GitHub Stats](https://github-readme-stats.vercel.app/api?username=ROHINSAI&theme=react&show_icons=true&hide_border=true&count_private=true)
 
 <br/>
 
