@@ -1,16 +1,21 @@
-## Hi there 👋
+### About Me
+---
+* **Rohin Sai Bhogadi**
+* B.Tech in Computer Science @ IIIT Sri City
+* Full Stack Web Developer (MERN Stack, Tailwind CSS, Socket.io)
+* Enthusiastic about Competitive Programming (C++) & Algorithmic Optimization
 
-<!--
-**ROHINSAI/ROHINSAI** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Activity & Stats
+---
 
-Here are some ideas to get you started:
+<!-- GitHub Contribution Graph -->
+![GitHub Contribution Graph](https://github-readme-activity-graph.vercel.app/graph?ROHINSAI&theme=react-dark&hide_border=true&area=true)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<br/>
+
+<!-- Side-by-Side Stat Cards -->
+<p align="center">
+  <!-- LeetCode Stats -->
+  <img src="https://leetcard.jacoblin.cool/Rohin_Sai?theme=dark&font=Inter&ext=activity" width="48%" />
+  
+</p>
